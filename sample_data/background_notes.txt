@@ -1,0 +1,2 @@
+Computer vision systems need carefully labeled datasets and stable camera conditions to perform well in industrial environments. Teams usually improve accuracy by monitoring drift, retraining the model, and reviewing edge cases with domain experts. The business value comes from integrating predictions into a workflow, not from the model alone.
+

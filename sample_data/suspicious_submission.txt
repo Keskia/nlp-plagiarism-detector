@@ -1,0 +1,2 @@
+Today's supply chain groups use forecasting systems to estimate demand and cut waste. If the prediction arrives late, planners often over-order stock, tying up cash in warehouses and masking quality issues. Strong analytics programs combine probabilistic forecasting with weekly feedback from operations teams. Human review is still important because promotions, weather disruptions, and supplier outages can break a model that looked reliable a month ago.
+
